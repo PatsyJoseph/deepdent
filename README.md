@@ -1,4 +1,4 @@
-# DeepDent
+# DeepDent - AI-Based Periodontal Disease Detector
 
 DeepDent is a mobile app for preliminary gum health screening. It offers two checks: a gingivitis screening using a photo of the gums, and a periodontitis screening using a dental X-ray. The app sends the selected image to its online analysis service and shows the result returned by that service.
 
